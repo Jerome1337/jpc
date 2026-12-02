@@ -1,34 +1,10 @@
 import type { MetadataRoute } from 'next';
 
-const robots = (): MetadataRoute.Robots => {
-  const baseUrl = 'https://www.jeromepogeant.com';
+import { siteUrl } from '@/src/data/site';
 
-  return {
-    rules: [
-      {
-        userAgent: '*',
-        allow: '/',
-        disallow: [
-          '/admin/',
-          '/private/',
-          '/api/',
-          '/*.js$',
-          '/*.css$',
-          '/*.map$',
-          '/*.tmp$',
-          '/*.temp$',
-          '/.env',
-          '/.git/',
-          '/.github/',
-          '/.vscode/',
-          '/_next/',
-        ],
-        crawlDelay: 10,
-      },
-    ],
-    sitemap: `${baseUrl}/sitemap.xml`,
-    host: baseUrl,
-  };
-};
+const robots = (): MetadataRoute.Robots => ({
+  rules: { userAgent: '*', allow: '/' },
+  sitemap: `${siteUrl}/sitemap.xml`,
+});
 
 export default robots;

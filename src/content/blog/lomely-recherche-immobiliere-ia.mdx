@@ -1,7 +1,8 @@
 ---
-title: 'lomely.fr : Recherche Immobilière par IA - Trouvez Votre Logement Automatiquement'
-description: 'Trouvez votre appartement ou maison idéale avec lomely.fr. Agent immobilier virtuel IA qui scanne SeLoger, Leboncoin, PAP 24h/24. Alertes personnalisées et analyse de marché automatisée.'
+title: 'Lomely, un agent IA pour la recherche immobilière'
+description: 'Lomely lit les annonces immobilières à votre place, note chaque bien sur 10 selon vos critères et vous envoie les meilleurs chaque matin.'
 date: '2025-10-19'
+updated: '2026-12-02'
 published: true
 slug: 'lomely-recherche-immobiliere-ia'
 tags:
@@ -13,95 +14,43 @@ tags:
     'proptech',
     'recherche-logement',
   ]
-keywords:
-  [
-    'lomely.fr',
-    'agent immobilier virtuel',
-    'recherche immobilière IA',
-    'veille immobilière automatique',
-    'alertes immobilières intelligentes',
-    'analyse prédictive IA',
-    'recommandations personnalisées',
-    'surveillance marché immobilier',
-    'SeLoger Leboncoin PAP',
-    'proptech France',
-    'économie de temps recherche',
-    'primo-accédants',
-    'investisseurs immobiliers',
-    'transformation digitale immobilier',
-    'machine learning immobilier',
-  ]
 ---
 
-# lomely.fr : La recherche immobilière révolutionnée par l'IA
+Chercher un appartement, c'est surtout lire des annonces : des centaines, sur plusieurs sites, pour en garder deux ou trois. J'ai créé [Lomely](https://lomely.fr) pour confier cette lecture à un agent qui applique les mêmes critères à chaque annonce, de la première à la dernière.
 
-La **recherche d'appartement** ou de maison en France peut rapidement devenir un véritable casse-tête. Entre les dizaines de **sites immobiliers** à consulter (SeLoger, Leboncoin, PAP), les **annonces immobilières** qui disparaissent en quelques heures et le temps considérable investi, **trouver un logement** idéal relève parfois du parcours du combattant. C'est précisément ce problème que [lomely.fr](https://lomely.fr) propose de résoudre grâce à l'**intelligence artificielle immobilier**.
+## Ce qui prend du temps dans une recherche immobilière
 
-## Le problème de la recherche immobilière traditionnelle
+Les annonces sont réparties sur plusieurs sites et les bonnes partent vite. Les filtres de ces sites s'arrêtent au budget, à la ville et à la surface : ils ne disent pas si un T2 à 127 000 € vaut mieux qu'un autre à 119 000 €, ni pourquoi. Il reste à ouvrir chaque fiche et à comparer à la main.
 
-Les chiffres parlent d'eux-mêmes : **plus de 10 heures par semaine** sont consacrées en moyenne à parcourir les **portails immobiliers** comme SeLoger, Leboncoin, PAP et autres **plateformes d'annonces**. Pourtant, seulement **5% des annonces** correspondent réellement aux critères recherchés pour **acheter un appartement** ou **trouver une location**.
+## Comment fonctionne Lomely
 
-Cette **recherche manuelle** présente trois limites majeures :
+### Vous décrivez votre recherche une fois
 
-- **L'épuisement décisionnel** face à des milliers d'**offres immobilières**
-- **L'impossibilité de surveiller le marché immobilier 24h/24**, notamment pendant les heures de travail
-- **Le manque d'expertise** pour évaluer la justesse d'un prix ou identifier les signaux d'alerte dans une **transaction immobilière**
+Secteur, budget, surface, ce qui est éliminatoire et ce qui compte le plus. Lomely en fait un agent, que vous pouvez modifier ou mettre en pause. Il propose trois stratégies : investissement, résidence principale et location.
 
-## Comment fonctionne Lomely : Votre agent immobilier virtuel IA
+### L'agent scanne les annonces toutes les heures
 
-[Lomely](https://lomely.fr) adopte une approche radicalement différente en automatisant l'ensemble du processus de **recherche de bien immobilier** :
+Il surveille 5 plateformes d'annonces dans 47 villes, dans un rayon de 10 km autour de chacune. La liste des plateformes n'est pas publiée, car elle évolue.
 
-### Surveillance continue du marché immobilier
+### Chaque bien reçoit une note sur 10
 
-Le système de **veille immobilière automatique** scanne en permanence **plus de 95% du marché immobilier français** : SeLoger, Leboncoin, PAP, Logic-Immo, Bien'ici, Orpi et bien d'autres **sites d'annonces immobilières**. Pendant que vous travaillez, dormez ou profitez de votre temps libre, l'**assistant IA** continue sa veille.
+La note se décompose critère par critère (localisation, budget, surface, équipements, performance énergétique), selon le poids que vous avez donné à chacun. Chaque bien arrive avec l'argument qui justifie sa note et ses points d'attention. Vous voyez par exemple qu'un bien a 8 grâce à son emplacement et à son prix, malgré un mauvais DPE.
 
-### Analyse intelligente et personnalisée par IA
+### Un email le matin
 
-Au-delà du simple **filtre de recherche** par budget ou localisation, Lomely effectue :
+Avant 8 h, vous recevez les biens trouvés depuis la veille, classés par note. Les matins où aucun bien ne dépasse votre seuil, vous ne recevez rien.
 
-- Une **analyse prédictive IA** de vos préférences réelles pour **acheter ou louer**
-- Une **estimation immobilière** par rapport au marché local
-- Une **détection des bonnes affaires immobilières** avec notation de pertinence
-- Des **recommandations personnalisées** avec points forts et points d'attention
+## Pour qui
 
-### Alertes immobilières en temps réel
+- les primo-accédants, qui comparent les biens sur des critères explicites ;
+- les investisseurs, qui voient le rendement locatif de chaque bien à partir de la formule Pro, et peuvent faire tourner plusieurs agents en parallèle avec la formule Investisseur ;
+- les locataires en zone tendue, où il faut répondre vite ;
+- les personnes qui déménagent pour le travail et cherchent à distance.
 
-Les **nouvelles annonces** sont détectées et analysées **en temps réel**. Vous recevez des **alertes immobilières intelligentes** pour les biens qui correspondent vraiment à vos critères, vous permettant de contacter les vendeurs ou propriétaires dans les premières heures et **gagner du temps** dans votre **projet immobilier**.
+## Comment je l'ai construit
 
-## Les résultats concrets
+Lomely est une application Next.js 16 (App Router). Claude, le modèle d'Anthropic, lit et note les annonces via MCP. Les paiements passent par Stripe, en achats ponctuels et sans abonnement, et les emails du matin partent automatiquement. Je l'ai lancé début 2026 avec plus de 80 premiers utilisateurs.
 
-L'efficacité de cette approche se mesure en chiffres :
+## Essayer Lomely
 
-- **Économie de 500+ heures** sur une recherche immobilière moyenne
-- **Couverture de 95% du marché** français
-- **80+ utilisateurs** ayant déjà rejoint la liste d'attente avant le lancement
-
-## Pour qui est fait Lomely ?
-
-Cette **solution proptech** s'adresse à tous les profils :
-
-- **Primo-accédants** cherchant une expertise pour leur **premier achat immobilier**
-- **Investisseurs immobiliers** souhaitant identifier rapidement les **opportunités d'investissement**
-- **Locataires** dans les zones tendues où la réactivité est cruciale pour **trouver un appartement**
-- **Personnes en mobilité professionnelle** devant gérer **recherche de logement** et déménagement
-
-## Transparence et confiance
-
-Lomely se distingue par son approche transparente :
-
-- **Modèle gratuit** pour démarrer
-- **Sources vérifiables** pour toutes les recommandations
-- **Algorithme explicable** qui s'améliore avec vos retours
-- **Protection de la vie privée** au cœur du service
-
-## L'Avenir de la recherche immobilière : PropTech et IA
-
-Comme le voyage avec Booking, l'emploi avec LinkedIn ou le commerce avec Amazon, le **secteur immobilier français** entre dans son ère de **transformation digitale**. [lomely.fr](https://lomely.fr) se positionne à l'avant-garde de ce mouvement **PropTech** en combinant **intelligence artificielle** et **big data immobilier**.
-
-## Rejoindre la révolution de la recherche immobilière par IA
-
-Avec un **lancement prévu début 2026** et une **version bêta accessible dès décembre 2025**, l'opportunité est là pour les early adopters qui souhaitent **optimiser leur recherche immobilière**.
-
-Dans un **marché immobilier** compétitif où les meilleures opportunités disparaissent en moins de 24 heures, pouvez-vous vous permettre de continuer à **chercher un logement** manuellement ?
-
-**Découvrez Lomely et rejoignez la liste d'attente** pour votre **recherche appartement automatique** : [https://lomely.fr](https://lomely.fr)
+Les 10 premières analyses sont offertes, sans carte bancaire : [lomely.fr](https://lomely.fr).

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type FC } from 'react';
 import useObserver from '@/src/hooks/useObserver';
 import { contactEmail, contactPhone } from '@/src/data/private';
 import Link from 'next/link';
+import { calendlyUrl } from '@/src/data/site';
 
 const Contact: FC = () => {
   const bookCallRef = useRef<HTMLAnchorElement | null>(null);
@@ -88,7 +89,7 @@ const Contact: FC = () => {
           </p>
           <Link
             ref={bookCallRef}
-            href="https://calendly.com/pogeantjerome/20min"
+            href={calendlyUrl}
             target="_blank"
             className="rounded-2xl bg-indigo-600 px-3.5 py-2.5 text-m font-semibold text-white
             hover:bg-indigo-500 focus-visible:outline-indigo-600 transition duration-300 ease-in-out

@@ -1,0 +1,22 @@
+# Jérôme Pogeant
+
+> Développeur web full stack freelance basé à Lille (React, Next.js, Node.js, TypeScript), 9 ans d'expérience. Il a travaillé pour Décathlon, Boulanger et Kiabi, et a créé Slidy et Lomely.
+
+## Profil
+
+- [Accueil](https://jeromepogeant.com/) : services, projets, compétences et contact
+- [Développeur React et Next.js freelance à Lille](https://jeromepogeant.com/developpeur-react-nextjs-freelance-lille) : missions proposées, projets React et Next.js, stack
+- [Prendre rendez-vous (20 min)](https://calendly.com/pogeantjerome/20min)
+- [Malt](https://malt.fr/profile/jeromepogeant)
+- [LinkedIn](https://linkedin.com/in/jeromepogeant)
+- [GitHub](https://github.com/jerome1337)
+- [Collective.Work](https://www.collective.work/profile/jerome-pogeant)
+
+## Produits
+
+- [Slidy](https://getslidy.com) : transforme les accroches et les photos d'un créateur en diaporamas photo TikTok, publiés par l'API officielle de TikTok
+- [Lomely](https://lomely.fr) : surveille les annonces immobilières en France et envoie les biens qui correspondent aux critères de l'utilisateur
+
+## Blog
+
+- [Lomely, un agent IA pour la recherche immobilière](https://jeromepogeant.com/blog/lomely-recherche-immobiliere-ia) : fonctionnement de Lomely et choix techniques

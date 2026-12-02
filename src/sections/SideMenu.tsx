@@ -35,7 +35,7 @@ const SideMenu: FC<Readonly<SideMenuProps>> = ({ isOpen, setIsOpen }) => (
           <img
             className="h-10 w-auto"
             src="/icon.svg"
-            alt="Pictograme du logo"
+            alt="Pictogramme du logo"
           />
         </Link>
         <button

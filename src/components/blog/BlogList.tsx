@@ -2,6 +2,7 @@ import type { FC } from 'react';
 import Tag from '../Tag';
 import type { BlogPost } from '@/src/utils/blog';
 import Link from 'next/link';
+import { formatDate } from '@/src/utils/formatDate';
 
 type BlogListProps = {
   posts: BlogPost[]
@@ -27,11 +28,7 @@ const BlogList: FC<BlogListProps> = ({ posts }) => {
           >
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-3">
               <time className="text-sm text-gray-500 dark:text-gray-400 mb-2 sm:mb-0">
-                {new Date(post.date).toLocaleDateString('fr-FR', {
-                  year: 'numeric',
-                  month: 'long',
-                  day: 'numeric',
-                })}
+                {formatDate(post.date)}
               </time>
               {post.tags && post.tags.length > 0 && (
                 <div className="flex flex-wrap gap-2">

@@ -9,6 +9,7 @@ type BlogPost = {
   title: string
   description: string
   date: string
+  updated: string
   tags: string[]
   keywords: string[]
   content: string
@@ -49,6 +50,7 @@ const getPostBySlug = (slug: string): BlogPost | null => {
       title: data.title || '',
       description: data.description || '',
       date: data.date || '',
+      updated: data.updated || data.date || '',
       tags: data.tags || [],
       keywords: data.keywords || [],
       published: data.published !== false,
@@ -77,6 +79,7 @@ const getPostsMeta = (): BlogPostMetadata[] => {
     title: post.title,
     description: post.description,
     date: post.date,
+    updated: post.updated,
     tags: post.tags,
     keywords: post.keywords,
     published: post.published,

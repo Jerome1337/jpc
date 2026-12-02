@@ -3,15 +3,17 @@ import type { FC } from 'react';
 import Tag from '../Tag';
 import { useMDXComponents } from '@/src/hooks/useMdxComponents';
 import { MDXRemote } from 'next-mdx-remote/rsc';
+import { formatDate } from '@/src/utils/formatDate';
 
 type BlogPostProps = {
   title: string
   date: string
+  updated: string
   content: string
   tags?: string[]
 };
 
-const BlogPost: FC<BlogPostProps> = ({ title, date, content, tags }) => {
+const BlogPost: FC<BlogPostProps> = ({ title, date, updated, content, tags }) => {
   const components = useMDXComponents({});
 
   return (
@@ -29,13 +31,19 @@ const BlogPost: FC<BlogPostProps> = ({ title, date, content, tags }) => {
         </h1>
 
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-8">
-          <time className="text-lg text-gray-600 dark:text-gray-400 mb-4 sm:mb-0">
-            {new Date(date).toLocaleDateString('fr-FR', {
-              year: 'numeric',
-              month: 'long',
-              day: 'numeric',
-            })}
-          </time>
+          <p className="text-lg text-gray-600 dark:text-gray-400 mb-4 sm:mb-0">
+            <time dateTime={date}>
+              {formatDate(date)}
+            </time>
+            {updated !== date && (
+              <>
+                {', mis à jour le '}
+                <time dateTime={updated}>
+                  {formatDate(updated)}
+                </time>
+              </>
+            )}
+          </p>
 
           {tags && tags.length > 0 && (
             <div className="flex flex-wrap gap-2">

@@ -4,6 +4,8 @@ import type { FC } from 'react';
 import Title from '../components/Title';
 import useObserver from '../hooks/useObserver';
 import Link from 'next/link';
+import { calendlyUrl } from '../data/site';
+import { reactFreelancePath } from '../data/reactFreelance';
 
 const Services: FC = () => {
   const { elementRef, isVisible } = useObserver();
@@ -70,6 +72,17 @@ const Services: FC = () => {
         </div>
       </div>
 
+      <p className="text-center text-lg text-gray-600 dark:text-gray-400 mb-16">
+        Vous cherchez un développeur React ou Next.js à Lille ?
+        {' '}
+        <Link
+          href={reactFreelancePath}
+          className="font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-500"
+        >
+          Voir ce que je propose
+        </Link>
+      </p>
+
       {/* CTA Section */}
       <div className="bg-gradient-to-r from-indigo-50 to-purple-50 dark:from-indigo-900/20 dark:to-purple-900/20 rounded-3xl p-8 text-center">
         <h3 className="text-2xl font-semibold text-gray-900 dark:text-white mb-4">
@@ -90,7 +103,7 @@ const Services: FC = () => {
             Discutons de votre projet
           </Link>
           <Link
-            href="https://calendly.com/pogeantjerome/20min"
+            href={calendlyUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="text-base font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 transition-colors"

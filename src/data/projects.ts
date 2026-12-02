@@ -121,6 +121,32 @@ Lancée début 2026 avec 80+ early adopters — de 10h de recherche hebdomadaire
     ],
     link: 'https://lomely.fr',
   },
+  {
+    title: 'Slidy - Diaporamas TikTok Automatisés',
+    description: [
+      `J'ai conçu et développé Slidy, et je le fais tourner en production. L'application transforme
+les accroches et les photos d'un créateur en diaporamas photo TikTok : elle choisit une photo par ligne de l'accroche,
+écrit le texte sur chaque diapositive, puis publie le diaporama ou l'envoie en brouillon dans TikTok,
+tout de suite ou à l'heure prévue.`,
+      `Les publications passent par l'API officielle de TikTok, dont Slidy a réussi l'audit Direct Post.
+Sur les offres payantes, Claude (Anthropic) choisit les photos et écrit des accroches. Stripe gère les abonnements
+et les photos sont stockées sur S3. Warmup, mon application de motivation sportive, publie ses diaporamas
+TikTok avec Slidy.`,
+    ],
+    technologies: [
+      'Astro',
+      'Bun',
+      'TypeScript',
+      'PostgreSQL',
+      'Drizzle ORM',
+      'TikTok API',
+      'Anthropic Claude',
+      'Stripe',
+      'AWS S3',
+      'SaaS',
+    ],
+    link: 'https://getslidy.com',
+  },
 ];
 
 export default projects;

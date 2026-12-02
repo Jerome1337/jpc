@@ -8,7 +8,7 @@ import { openGraph, siteName, siteUrl } from '@/src/data/site';
 
 import '@/src/styles/globals.css';
 
-const defaultTitle = 'Jérôme Pogeant | Développeur Web Indépendant';
+const defaultTitle = 'Jérôme Pogeant | Développeur web freelance à Lille';
 const description = 'Développeur web freelance à Lille, full stack React, Next.js et Node.js. '
   + '9 ans d\'expérience sur des projets grands comptes : Décathlon, Boulanger, Kiabi.';
 

@@ -30,7 +30,7 @@ const SideMenu: FC<Readonly<SideMenuProps>> = ({ isOpen, setIsOpen }) => (
       <div className="flex items-center justify-between">
         <Link href="#">
           <span className="sr-only">
-            Jérôme Pogeant | Développeur Web Indépendant
+            Jérôme Pogeant | Développeur web freelance à Lille
           </span>
           <img
             className="h-10 w-auto"

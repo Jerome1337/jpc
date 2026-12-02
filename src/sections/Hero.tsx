@@ -30,7 +30,7 @@ const Hero: FC = () => (
           </span>
         </p>
         <h1 className="text-4xl md:text-7xl font-bold tracking-tight text-balance text-gray-900 dark:text-white">
-          Développeur d'App Web Scalables
+          Développeur web freelance à Lille
         </h1>
         <p className="mt-4 md:mt-6 font-semibold text-pretty text-indigo-600 dark:text-indigo-400 sm:text-xl/8">
           Applications web scalables & durables
